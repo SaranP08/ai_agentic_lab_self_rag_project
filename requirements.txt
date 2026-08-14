@@ -1,0 +1,8 @@
+groq>=0.4.0
+scikit-learn>=1.0.0
+python-dotenv>=1.0.0
+streamlit>=1.30.0
+faiss-cpu>=1.7.4
+sentence-transformers>=2.2.2
+pypdf>=3.0.0
+mem0ai>=0.1.0
